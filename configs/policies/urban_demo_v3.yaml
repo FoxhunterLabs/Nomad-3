@@ -1,0 +1,29 @@
+metadata:
+  id: "urban_demo_v3"
+  version: "3.0.0"
+  author: "Nomad 3"
+  created_at: "2025-12-04T00:00:00Z"
+  scope: "simulation"
+  mode_allow: ["shadow", "training", "live"]
+
+signing:
+  algo: "none"
+  signature: null
+
+envelope:
+  stability_min_live: 50
+  drift_max_live: 60
+
+actions:
+  stop_safe:
+    drift_max: 80
+    stability_min: 35
+  cautious:
+    drift_max: 40
+    stability_min: 65
+  normal:
+    drift_max: 20
+    stability_min: 80
+
+escalation:
+  require_dual_approval: []
